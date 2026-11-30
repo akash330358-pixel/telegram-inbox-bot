@@ -37,6 +37,19 @@ def webhook():
     user_id = user.get("id")
 
     if not user_id:
+            text = msg.get("text", "")
+
+    if text == "/start":
+        send_message(
+            user_id,
+            "👋 আসসালামু আলাইকুম! ❤️\n\n"
+            "AKASH VAI PERSONAL BOT-এ আপনাকে স্বাগতম।\n\n"
+            "📩 আপনার যেকোনো প্রশ্ন বা সমস্যা আমাদের পাঠাতে পারেন।\n"
+            "👨‍💻 আপনার মেসেজ সরাসরি Admin-এর কাছে পৌঁছে যাবে।\n"
+            "⏳ Admin যত দ্রুত সম্ভব উত্তর দেবেন।\n\n"
+            "Admin: @AKASH_VAI_077\n\n"
+            "❤️ আমাদের সঙ্গে থাকার জন্য ধন্যবাদ।"
+        )
         return "OK"
 
     if user_id == ADMIN_ID:
