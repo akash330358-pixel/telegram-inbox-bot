@@ -51,6 +51,7 @@ def webhook():
             "❤️ আমাদের সঙ্গে থাকার জন্য ধন্যবাদ।"
         )
         return "OK"
+            text = msg.get("text", "")
 
     if user_id == ADMIN_ID:
         reply = msg.get("reply_to_message", {})
